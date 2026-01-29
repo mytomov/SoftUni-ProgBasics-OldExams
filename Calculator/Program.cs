@@ -76,11 +76,7 @@ namespace Calculator
                 {
                     Console.WriteLine("Cannot divide {0} by zero", num1);
                 }
-                else
-                {
-                    var sum = num1 % num2;
-                    Console.WriteLine("{0} {1} {2} = {3}", num1, op, num2, sum);
-                }
+
             }
         }
     }
