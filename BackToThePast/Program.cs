@@ -23,7 +23,7 @@ namespace BackToThePast
                 }
                 else if (currentYear % 2 != 0)
                 {
-                    inheritance = inheritance - (12000 + (50 * ageOld));
+                    inheritance = inheritance - (15000 + (50 * ageOld));
                 }
                 
             }
